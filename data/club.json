@@ -1,0 +1,49 @@
+{
+  "club": {
+    "nom": "SMUC Handball",
+    "slogan": "Section handball du SMUC, Marseille",
+    "contact": { "email": "handball@exemple.fr", "telephone": "00 00 00 00 00", "adresse": "Salle à compléter, Marseille" },
+    "presentation": "Bienvenue sur l'application de la section handball du SMUC. Retrouvez ici toutes les informations du club : actualités, calendrier, équipes et espace bénévoles."
+  },
+  "actualites": [
+    { "date": "2026-12-21", "titre": "Lancement de l'application du club", "texte": "Cette application centralise les informations du club. Les contenus seront mis à jour par le bureau." },
+    { "date": "2026-12-21", "titre": "Trêve de fin d'année", "texte": "Dates de reprise des entraînements à confirmer par le bureau." }
+  ],
+  "evenements": [
+    { "date": "2027-01-09", "titre": "Reprise du championnat (exemple)", "lieu": "À compléter", "type": "Match" },
+    { "date": "2027-01-23", "titre": "Soirée du club (exemple)", "lieu": "À compléter", "type": "Vie du club" }
+  ],
+  "infos": [
+    { "titre": "Inscriptions et licences", "texte": "Documents à fournir : certificat médical, autorisation parentale pour les mineurs, règlement de la cotisation. Détails à compléter." },
+    { "titre": "Cotisations", "texte": "Tarifs par catégorie à compléter." },
+    { "titre": "Accès aux salles", "texte": "Adresses et plans d'accès à compléter." }
+  ],
+  "equipes": [
+    { "id": "u11", "nom": "-11 ans", "categorie": "École de hand", "coach": "À compléter", "entrainements": [{ "jour": "À compléter", "heure": "", "lieu": "" }], "matchs": [], "effectif": [] },
+    { "id": "u13", "nom": "-13 ans", "categorie": "Jeunes", "coach": "À compléter", "entrainements": [{ "jour": "À compléter", "heure": "", "lieu": "" }], "matchs": [], "effectif": [] },
+    { "id": "u15", "nom": "-15 ans", "categorie": "Jeunes", "coach": "À compléter", "entrainements": [{ "jour": "À compléter", "heure": "", "lieu": "" }], "matchs": [], "effectif": [] },
+    { "id": "u18", "nom": "-18 ans", "categorie": "Jeunes", "coach": "À compléter", "entrainements": [{ "jour": "À compléter", "heure": "", "lieu": "" }], "matchs": [], "effectif": [] },
+    { "id": "seniors-m", "nom": "Seniors masculins", "categorie": "Seniors", "coach": "À compléter", "entrainements": [{ "jour": "À compléter", "heure": "", "lieu": "" }], "matchs": [], "effectif": [] },
+    { "id": "seniors-f", "nom": "Seniors féminines", "categorie": "Seniors", "coach": "À compléter", "entrainements": [{ "jour": "À compléter", "heure": "", "lieu": "" }], "matchs": [], "effectif": [] }
+  ],
+  "benevoles": {
+    "intro": "Le club vit grâce à ses bénévoles. Chaque match à domicile demande une petite équipe : voici les missions et les prochains besoins.",
+    "missions": [
+      { "nom": "Table de marque", "detail": "Chronomètre et feuille de match. Formation assurée avant la première fois." },
+      { "nom": "Buvette", "detail": "Préparation et service avant, pendant et après le match." },
+      { "nom": "Accueil et installation", "detail": "Mise en place de la salle, accueil des équipes et des arbitres." },
+      { "nom": "Transport et accompagnement", "detail": "Covoiturage des jeunes lors des déplacements." },
+      { "nom": "Événements", "detail": "Tournois, soirées, stand de rentrée." }
+    ],
+    "besoins": [
+      { "date": "2027-01-09", "equipe": "Seniors masculins", "mission": "Table de marque", "places": 2 },
+      { "date": "2027-01-09", "equipe": "Seniors masculins", "mission": "Buvette", "places": 3 },
+      { "date": "2027-01-23", "equipe": "Club", "mission": "Événements", "places": 5 }
+    ],
+    "contact": "benevoles@exemple.fr",
+    "documents": [
+      { "titre": "Guide de la table de marque", "url": "" },
+      { "titre": "Charte du bénévole", "url": "" }
+    ]
+  }
+}
