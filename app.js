@@ -1,7 +1,9 @@
 const $app = document.getElementById('app');
 let D = null, EVENTS = [], FF = null;
 const RSVP = {}, TASKS = {};
-let groupeFiltre = 'all';
+let groupeFiltre = 'all', ROLE = 'joueur';
+const MES = new Set();
+const ROLES = {joueur:'Joueur', parent:'Parent', coach:'Coach', admin:'Administrateur'};
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const JOURS = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
 const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -42,6 +44,89 @@ function ffMatchs() {
   return out;
 }
 
+
+/* ---------- Export calendrier ---------- */
+const pad = n => String(n).padStart(2, '0');
+function evTimes(e) {
+  const hm = (e.debut || '00:00').padStart(5, '0'), [h, m] = hm.split(':').map(Number);
+  let fin = e.fin ? e.fin.padStart(5, '0') : null;
+  if (!fin) { const t = h * 60 + m + (e.type === 'match' ? 120 : 90); fin = `${pad(Math.floor(t / 60) % 24)}:${pad(t % 60)}`; }
+  const d = e.date.replace(/-/g, '');
+  return {start: `${d}T${hm.replace(':', '')}00`, end: `${d}T${fin.replace(':', '')}00`};
+}
+const icsEsc = t => String(t ?? '').replace(/\\/g, '\\\\').replace(/[,;]/g, m => '\\' + m).replace(/\n/g, '\\n');
+function icsEvent(e) {
+  const t = evTimes(e), g = grp(e.groupe);
+  const desc = [g ? g.nom : '', e.competition ? e.competition + (e.poule ? ' · ' + e.poule : '') : '', 'SMUC Handball'].filter(Boolean).join(' · ');
+  return ['BEGIN:VEVENT', `UID:${e.id}@smuc-handball`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, '')}`,
+    `DTSTART;TZID=Europe/Paris:${t.start}`, `DTEND;TZID=Europe/Paris:${t.end}`,
+    `SUMMARY:${icsEsc((e.type === 'match' ? 'Match · ' : '') + e.titre)}`, `LOCATION:${icsEsc(e.lieu)}`, `DESCRIPTION:${icsEsc(desc)}`, 'END:VEVENT'];
+}
+function icsFile(list) {
+  const tz = ['BEGIN:VTIMEZONE', 'TZID:Europe/Paris', 'BEGIN:STANDARD', 'DTSTART:19701025T030000', 'RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU', 'TZOFFSETFROM:+0200', 'TZOFFSETTO:+0100', 'END:STANDARD',
+    'BEGIN:DAYLIGHT', 'DTSTART:19700329T020000', 'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU', 'TZOFFSETFROM:+0100', 'TZOFFSETTO:+0200', 'END:DAYLIGHT', 'END:VTIMEZONE'];
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//SMUC Handball//FR', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:SMUC Handball', ...tz, ...list.flatMap(icsEvent), 'END:VCALENDAR'];
+  return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(lines.join('\r\n'));
+}
+function gcalUrl(e) {
+  const t = evTimes(e);
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.titre) + '&dates=' + t.start + '/' + t.end + '&ctz=Europe/Paris&location=' + encodeURIComponent(e.lieu || '');
+}
+const calBtn = (e, cls = 'btn alt') => `<a class="${cls}" href="${icsFile([e])}" download="smuc-${esc(e.id)}.ics">Ajouter au calendrier</a>`;
+const calAll = (list, label = 'Exporter vers mon calendrier') => list.length ? `<a class="btn alt" href="${icsFile(list)}" download="smuc-handball.ics">${esc(label)} (${list.length})</a>` : '';
+
+/* ---------- Profils ---------- */
+const mesEvents = () => MES.size ? EVENTS.filter(e => MES.has(e.groupe)) : EVENTS;
+const monCoachGroupes = () => D.equipes.filter(e => MES.has(e.id));
+function convocation(e) {
+  const g = grp(e.groupe), body = `Bonjour,\n\nConvocation ${e.type === 'match' ? 'au match' : "à l'entraînement"} : ${e.titre}\nDate : ${fmtLong(e.date)} à ${e.debut}\nLieu : ${e.lieu}\n\nMerci de répondre Présent / Absent dans l'application SMUC Handball.\n\n${g ? g.nom : ''}`;
+  return `mailto:?subject=${encodeURIComponent('Convocation · ' + e.titre)}&body=${encodeURIComponent(body)}`;
+}
+function manques() {
+  const out = [];
+  D.equipes.forEach(e => { if (/compléter|confirmer/i.test(e.coach)) out.push(`${e.nom} : coach à renseigner`); if (!e.entrainements.length) out.push(`${e.nom} : aucun créneau d'entraînement`); });
+  if (!FF) out.push('Données FFHandball indisponibles');
+  return out;
+}
+function profil() {
+  const gchips = D.equipes.map(e => `<label class="check"><input type="checkbox" data-mes="${esc(e.id)}"${MES.has(e.id) ? ' checked' : ''}><span>${esc(e.nom)}</span></label>`).join('');
+  const lab = {joueur:'Mes groupes', parent:"Groupes de mon enfant", coach:'Les groupes que j’entraîne', admin:''}[ROLE];
+  let panel = '';
+  const prochains = mesEvents().filter(e => e.type === 'match');
+  if (ROLE === 'joueur' || ROLE === 'parent') {
+    const nx = mesEvents().slice(0, 5);
+    const need = EVENTS.filter(e => e.missions && (!MES.size || MES.has(e.groupe))).slice(0, 4);
+    panel = `<h2 class="mois sans">${ROLE === 'parent' ? 'Prochains rendez-vous de mon enfant' : 'Mes prochains rendez-vous'}</h2>${MES.size ? nx.map(eventCard).join('') || '<p class="todo">Rien de prévu.</p>' : '<p class="todo">Choisissez au moins un groupe ci-dessus.</p>'}
+    <p>${calAll(mesEvents(), 'Exporter mon planning')}</p>
+    ${ROLE === 'parent' ? `<h2 class="mois sans">Donner un coup de main</h2><p class="note" style="margin-top:0">Les matchs à domicile ont besoin de parents bénévoles (table de marque, buvette, accueil).</p>${need.map(e => `<a class="row" href="#/evenements/${esc(e.id)}">${dbox(e.date)}<div class="grow"><strong>${esc(e.titre)}</strong><br><small>${e.missions.map(m => esc(m.mission) + ' ×' + m.places).join(' · ')}</small></div><span class="chev" aria-hidden="true">›</span></a>`).join('') || '<p class="todo">Aucun match à domicile pour le moment.</p>'}` : ''}`;
+  } else if (ROLE === 'coach') {
+    const gs = monCoachGroupes();
+    panel = !gs.length ? '<p class="todo">Choisissez vos groupes ci-dessus.</p>' : gs.map(g => {
+      const evs = EVENTS.filter(e => e.groupe === g.id).slice(0, 5);
+      return `<section class="card"><h3>${esc(g.nom)}</h3><p class="note" style="margin-top:0">Coach : ${todo(g.coach)}</p>
+      ${evs.map(e => `<div class="row" style="flex-wrap:wrap">${dbox(e.date)}<div class="grow"><strong>${esc(e.titre)}</strong><br><small>${when(e)} · ${todo(e.lieu)}</small></div><a class="btn alt" href="${convocation(e)}">Convoquer</a></div>`).join('') || '<p class="todo">Aucun événement.</p>'}
+      ${ffComps(g.id).map(c => `<p class="note"><a href="${esc(c.url)}" target="_blank" rel="noopener">Feuille de poule FFHandball : ${esc(c.competition)}</a></p>`).join('')}</section>`;
+    }).join('') + `<p>${calAll(mesEvents(), 'Exporter le calendrier de mes groupes')}</p><p class="note">Le bouton Convoquer prépare un e-mail ; ajoutez les adresses de vos joueurs ou parents.</p>`;
+  } else {
+    const matchs = EVENTS.filter(e => e.type === 'match'), need = matchs.filter(e => e.missions);
+    const m = manques();
+    panel = `<h2 class="mois sans">Tableau de bord</h2><div class="grid">
+    <div class="card"><h3>${D.equipes.length}</h3><p>groupes</p></div><div class="card"><h3>${matchs.length}</h3><p>matchs à venir</p></div>
+    <div class="card"><h3>${need.length}</h3><p>matchs à domicile avec missions bénévoles</p></div><div class="card"><h3>${FF ? esc(new Date(FF.maj).toLocaleDateString('fr-FR', {day:'numeric',month:'short'})) : '–'}</h3><p>dernière synchronisation FFHandball</p></div></div>
+    <h2 class="mois sans">À compléter</h2>${m.length ? `<ul class="list">${m.map(x => `<li class="row"><div class="grow">${esc(x)}</div></li>`).join('')}</ul>` : '<p>Rien à signaler.</p>'}
+    <h2 class="mois sans">Actions</h2><div class="card"><p><a class="btn" href="https://github.com/sylvainlauricella-ai/smuc-handball/actions/workflows/maj-ffhb.yml" target="_blank" rel="noopener">Lancer la synchronisation FFHandball</a></p>
+    <p><a class="btn alt" href="https://github.com/sylvainlauricella-ai/smuc-handball/edit/main/data/club.json" target="_blank" rel="noopener">Modifier les infos du club</a></p>
+    <p>${calAll(EVENTS, 'Exporter tout le calendrier du club')}</p></div>
+    <p class="note">Les actions GitHub demandent un compte autorisé sur le dépôt.</p>`;
+  }
+  return `<h1>Mon profil</h1>
+  <p class="lead">Choisissez votre profil pour adapter l'application.</p>
+  <div class="filters scroll" role="group" aria-label="Profil">${Object.entries(ROLES).map(([k, l]) => `<button class="chip" data-role="${k}" aria-pressed="${k === ROLE}">${l}</button>`).join('')}</div>
+  ${lab ? `<h2 class="mois sans">${lab}</h2><div class="card"><fieldset class="mes">${gchips}</fieldset></div>` : ''}
+  ${panel}
+  <p class="note">Les profils personnalisent l'affichage sur cet appareil. Ils ne protègent pas l'accès : n'y mettez aucune donnée personnelle.</p>`;
+}
+
 function buildEvents() {
   const ev = [], start = new Date(); start.setHours(12, 0, 0, 0);
   const jour = {lundi:1,mardi:2,mercredi:3,jeudi:4,vendredi:5,samedi:6,dimanche:0};
@@ -67,17 +152,18 @@ const when = e => `${esc(e.debut)}${e.fin ? ' – ' + esc(e.fin) : ''}`;
 
 function eventCard(e) {
   const g = grp(e.groupe), v = RSVP[e.id];
-  return `<article class="ev"><a class="ev-main" href="#/evenements/${esc(e.id)}">${dbox(e.date)}<div class="grow"><span class="chip-type ${e.type}">${TYPES[e.type]}</span><h3>${esc(e.titre)}</h3><p>${when(e)} · ${todo(e.lieu)}</p>${e.missions ? '<p class="vol">Bénévoles recherchés</p>' : ''}</div></a>${rsvpButtons(e.id)}${v ? '' : ''}</article>`;
+  return `<article class="ev"><a class="ev-main" href="#/evenements/${esc(e.id)}">${dbox(e.date)}<div class="grow"><span class="chip-type ${e.type}">${TYPES[e.type]}</span><h3>${esc(e.titre)}</h3><p>${when(e)} · ${todo(e.lieu)}</p>${e.missions ? '<p class="vol">Bénévoles recherchés</p>' : ''}</div></a>${rsvpButtons(e.id)}<p class="ev-cal"><a href="${icsFile([e])}" download="smuc-${esc(e.id)}.ics">Ajouter au calendrier</a></p></article>`;
 }
 
 function evenements() {
-  const chips = [{id:'all',nom:'Tous'}, ...D.equipes.map(e => ({id:e.id, nom:e.nom}))];
-  const list = EVENTS.filter(e => groupeFiltre === 'all' || e.groupe === groupeFiltre);
+  const chips = [{id:'all',nom:'Tous'}, ...(MES.size && ROLE !== 'admin' ? [{id:'mine',nom:'Mes groupes'}] : []), ...D.equipes.map(e => ({id:e.id, nom:e.nom}))];
+  const list = EVENTS.filter(e => groupeFiltre === 'all' || (groupeFiltre === 'mine' ? MES.has(e.groupe) : e.groupe === groupeFiltre));
   let mois = '', html = '';
   list.forEach(e => { const m = fmtMois(e.date); if (m !== mois) { mois = m; html += `<h2 class="mois">${esc(m)}</h2>`; } html += eventCard(e); });
   return `<h1>Événements</h1>
   <div class="filters scroll" role="group" aria-label="Filtrer par groupe">${chips.map(c => `<button class="chip" data-g="${esc(c.id)}" aria-pressed="${c.id === groupeFiltre}">${esc(c.nom)}</button>`).join('')}</div>
   ${html || '<p class="todo">Aucun événement à venir pour ce groupe.</p>'}
+  <p>${calAll(list, 'Exporter vers mon calendrier')}</p>
   <p class="note">Entraînements générés d'après le planning 2026-2027. Les matchs viennent du site de la FFHandball${FF ? ', mis à jour le ' + esc(new Date(FF.maj).toLocaleDateString('fr-FR', {day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})) : ''}.</p>`;
 }
 
@@ -89,7 +175,8 @@ function evenement(id) {
   return `<a class="back" href="#/evenements">← Événements</a>
   <section class="detail"><span class="chip-type ${e.type}">${TYPES[e.type]}</span><h1>${esc(e.titre)}</h1>
   <dl><dt>Quand</dt><dd>${esc(fmtLong(e.date))}, ${when(e)}</dd><dt>Où</dt><dd>${todo(e.lieu)}</dd>${g ? `<dt>Groupe</dt><dd><a href="#/groupes/${esc(g.id)}">${esc(g.nom)}</a>${g.coach ? ' · Coach : ' + todo(g.coach) : ''}</dd>` : ''}</dl></section>
-  <section class="card"><h2>Serez-vous présent ?</h2>${rsvpButtons(e.id)}<p class="note" role="status">${msg ? esc(msg) + ' Réponse enregistrée sur cet appareil pour cette visite.' : 'Répondez pour prévenir le coach.'}</p></section>
+  <section class="card"><h2>Ajouter à mon agenda</h2><p>${calBtn(e)} <a class="btn alt" href="${gcalUrl(e)}" target="_blank" rel="noopener">Google Agenda</a></p></section>
+  <section class="card"><h2>${ROLE === 'parent' ? 'Votre enfant sera-t-il présent ?' : 'Serez-vous présent ?'}</h2>${rsvpButtons(e.id)}<p class="note" role="status">${msg ? esc(msg) + ' Réponse enregistrée sur cet appareil pour cette visite.' : 'Répondez pour prévenir le coach.'}</p></section>
   ${e.missions ? volontaires(e) : ''}`;
 }
 
@@ -187,11 +274,14 @@ function route() {
   let [, tab = 'evenements', id] = (location.hash || '#/evenements').split('/');
   if (tab === 'infos') tab = 'club';
   if (tab === 'inscriptions') tab = 'benevoles';
-  const views = {evenements: () => id ? evenement(id) : evenements(), groupes: () => id ? groupe(id) : groupes(), actus, benevoles, club};
+  const views = {evenements: () => id ? evenement(id) : evenements(), groupes: () => id ? groupe(id) : groupes(), actus, benevoles, club, profil};
   $app.innerHTML = (views[tab] || views.evenements)();
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   document.querySelectorAll('.chip').forEach(b => b.onclick = () => { groupeFiltre = b.dataset.g; route(); });
   document.querySelectorAll('[data-rsvp]').forEach(b => b.onclick = () => { RSVP[b.dataset.rsvp] = b.dataset.val; const y = window.scrollY; route(); window.scrollTo(0, y); });
+  document.querySelectorAll('[data-role]').forEach(b => b.onclick = () => { ROLE = b.dataset.role; if (ROLE === 'admin') MES.clear(); route(); });
+  document.querySelectorAll('[data-mes]').forEach(b => b.onchange = () => { b.checked ? MES.add(b.dataset.mes) : MES.delete(b.dataset.mes); const y = window.scrollY; route(); window.scrollTo(0, y); });
+  const pb = document.getElementById('profil-btn'); if (pb) pb.textContent = ROLES[ROLE];
   if (tab === 'evenements' && id) bindForm(id);
   if (!document.body.dataset.keep) window.scrollTo(0, 0);
 }

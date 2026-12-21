@@ -74,3 +74,10 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:.5rem}legend{font-weight:6
 .res .eq{flex:1}.res span:first-child{color:#8a8d93;min-width:44px}
 .cl{width:100%;border-collapse:collapse;font-size:.88rem}.cl th,.cl td{padding:5px 4px;text-align:right}.cl th:nth-child(2),.cl td:nth-child(2){text-align:left}
 .cl tr.me{background:#111214;color:#fff;font-weight:600}
+
+.top{display:flex;align-items:center;justify-content:space-between}
+.role{color:#fff;text-decoration:none;border:1px solid #8a8d93;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;font-weight:600}
+.btn.alt{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.ev-cal{margin:.4rem 0 0;font-size:.82rem}
+.mes{border:0;margin:0;padding:0;display:grid;gap:.4rem;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.mois.sans{text-transform:none}
