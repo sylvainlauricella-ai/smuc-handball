@@ -45,10 +45,10 @@ function equipe(id) {
 
 function benevoles() {
   const b = D.benevoles;
-  const needs = [...b.besoins].sort((a, c) => a.date.localeCompare(c.date));
   return `<section class="hero"><h1>Espace bénévoles</h1><p>${esc(b.intro)}</p></section>
-  <h2>Prochains besoins</h2>
-  <ul class="list">${needs.map(n => `<li class="row">${dbox(n.date)}<div class="grow"><strong>${esc(n.mission)}</strong><br><small>${esc(n.equipe)}</small></div><span class="places">${n.places} place${n.places > 1 ? 's' : ''}</span><a class="btn" href="mailto:${esc(b.contact)}?subject=${encodeURIComponent('Bénévolat : ' + n.mission + ' le ' + n.date)}">Je m'inscris</a></li>`).join('')}</ul>
+  <h2>S'inscrire à un match</h2>
+  <p>Choisissez un match et la mission qui vous convient.</p>
+  <p><a class="btn" href="#/inscriptions">Voir les matchs et s'inscrire</a></p>
   <h2>Les missions</h2>
   <div class="grid">${b.missions.map(m => `<div class="card"><h3>${esc(m.nom)}</h3><p>${esc(m.detail)}</p></div>`).join('')}</div>
   <h2>Documents</h2>
@@ -56,14 +56,70 @@ function benevoles() {
   <p style="margin-top:1.5rem">Une question ? <a href="mailto:${esc(b.contact)}">${esc(b.contact)}</a></p>`;
 }
 
+
+const KEY = 'smuc-inscriptions';
+const mine = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
+const saveMine = o => { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch {} };
+const fmtLong = d => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', {weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const sortedMatchs = () => [...D.matchs].sort((a, b) => (a.date + a.heure).localeCompare(b.date + b.heure));
+
+function inscriptions() {
+  const m = mine();
+  return `<section class="hero"><h1>Inscriptions bénévoles</h1><p>Un match à domicile, une petite équipe de bénévoles. Choisissez un match pour voir les missions et vous inscrire.</p></section>
+  <h2>Prochains matchs</h2>
+  <ul class="list">${sortedMatchs().map(x => {
+    const total = x.missions.reduce((s, y) => s + y.places, 0);
+    return `<li><a class="row" style="text-decoration:none;color:inherit" href="#/inscriptions/${esc(x.id)}">${dbox(x.date)}<div class="grow"><strong>${esc(x.equipe)} · ${todo(x.adversaire)}</strong><br><small>${esc(x.heure)} · ${todo(x.lieu)}</small></div><span class="places">${total} places</span>${m[x.id] ? '<span class="tag">Inscrit</span>' : '<span class="btn">S\'inscrire</span>'}</a></li>`;
+  }).join('')}</ul>`;
+}
+
+function inscription(id) {
+  const x = D.matchs.find(y => y.id === id);
+  if (!x) return `<p>Match introuvable.</p><a href="#/inscriptions">Retour</a>`;
+  const done = mine()[id];
+  return `<a class="back" href="#/inscriptions">← Tous les matchs</a>
+  <h2 style="margin-top:.5rem">${esc(x.equipe)} · ${todo(x.adversaire)}</h2>
+  <p class="date">${esc(fmtLong(x.date))} à ${esc(x.heure)} · ${todo(x.lieu)}</p>
+  ${done ? `<div class="card ok" role="status"><h3>Demande enregistrée</h3><p>Merci ${esc(done.nom)}. Votre message d'inscription (${esc(done.missions.join(', '))}) a été préparé dans votre messagerie. Si vous ne l'avez pas envoyé, rouvrez le formulaire ci-dessous.</p></div>` : ''}
+  <form id="form" class="card form" novalidate>
+    <fieldset><legend>Missions disponibles</legend>
+      ${x.missions.map((y, i) => `<label class="check"><input type="checkbox" name="mission" value="${esc(y.mission)}"><span><strong>${esc(y.mission)}</strong><br><small>${y.places} place${y.places > 1 ? 's' : ''} à pourvoir</small></span></label>`).join('')}
+    </fieldset>
+    <label>Nom et prénom<input name="nom" required autocomplete="name"></label>
+    <label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label>
+    <label>Email<input name="email" type="email" autocomplete="email"></label>
+    <label>Message (facultatif)<textarea name="msg" rows="3"></textarea></label>
+    <p id="err" class="err" role="alert" hidden></p>
+    <button class="btn" type="submit">Envoyer mon inscription</button>
+    <p class="note">Le bouton ouvre un email pré-rempli à ${esc(D.benevoles.contact)}. Un responsable confirme ensuite votre place.</p>
+  </form>`;
+}
+
+function bindForm(id) {
+  const f = document.getElementById('form'); if (!f) return;
+  const x = D.matchs.find(y => y.id === id);
+  f.onsubmit = e => {
+    e.preventDefault();
+    const fd = new FormData(f), missions = fd.getAll('mission'), nom = (fd.get('nom') || '').trim(), tel = (fd.get('tel') || '').trim();
+    const err = document.getElementById('err');
+    if (!missions.length || !nom || !tel) { err.hidden = false; err.textContent = 'Choisissez au moins une mission et renseignez votre nom et votre téléphone.'; return; }
+    err.hidden = true;
+    const body = `Bonjour,\n\nJe souhaite m'inscrire comme bénévole.\n\nMatch : ${x.equipe} · ${x.adversaire}\nDate : ${fmtLong(x.date)} à ${x.heure}\nLieu : ${x.lieu}\nMission(s) : ${missions.join(', ')}\n\nNom : ${nom}\nTéléphone : ${tel}\nEmail : ${fd.get('email') || ''}\n${fd.get('msg') ? '\nMessage : ' + fd.get('msg') + '\n' : ''}\nMerci !`;
+    const o = mine(); o[id] = { nom, missions }; saveMine(o);
+    location.href = `mailto:${D.benevoles.contact}?subject=${encodeURIComponent('Bénévolat ' + x.equipe + ' le ' + x.date)}&body=${encodeURIComponent(body)}`;
+    setTimeout(route, 400);
+  };
+}
+
 function route() {
   if (!D) return;
   const [, tab = 'infos', id] = (location.hash || '#/infos').split('/');
-  const view = tab === 'equipes' ? (id ? equipe(id) : equipes()) : tab === 'benevoles' ? benevoles() : infos();
+  const view = tab === 'equipes' ? (id ? equipe(id) : equipes()) : tab === 'benevoles' ? benevoles() : tab === 'inscriptions' ? (id ? inscription(id) : inscriptions()) : infos();
   $app.innerHTML = view;
   document.querySelectorAll('.tabs a').forEach(a => a.toggleAttribute('aria-current', a.dataset.tab === tab) || a.removeAttribute('aria-current'));
   document.querySelectorAll('.tabs a').forEach(a => a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   document.querySelectorAll('.chip').forEach(b => b.onclick = () => { filtre = b.dataset.cat; route(); });
+  if (tab === 'inscriptions' && id) bindForm(id);
   window.scrollTo(0, 0);
 }
 

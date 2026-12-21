@@ -34,4 +34,15 @@ main{max-width:980px;margin:0 auto;padding:0 1rem 3rem}
 dl{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1rem;margin:0}dt{color:var(--muted)}dd{margin:0}
 .places{font-weight:600;color:var(--navy)}
 .foot{text-align:center;color:var(--muted);padding:1.5rem 1rem;border-top:1px solid var(--line);font-size:.9rem}
-@media(max-width:560px){h1{font-size:2.1rem}.tabs{width:100%;justify-content:space-between}.tabs a{flex:1;text-align:center;padding:.5rem .3rem}.row{flex-wrap:wrap}}
+@media(max-width:560px){h1{font-size:2.1rem}.tabs{width:100%;justify-content:space-between}.tabs a{flex:1;text-align:center;padding:.5rem .2rem;font-size:.9rem}.row{flex-wrap:wrap}}
+
+.form{display:grid;gap:1rem;margin-top:1rem}
+.form label{display:grid;gap:.3rem;font-weight:500}
+.form input:not([type=checkbox]),.form textarea{font:inherit;padding:.65rem .8rem;border:1px solid #b9bbc0;border-radius:8px;background:#fff;color:var(--ink)}
+.form input:focus-visible,.form textarea:focus-visible{outline:3px solid #8a8d93;outline-offset:1px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:.5rem}legend{font-weight:600;margin-bottom:.4rem}
+.form .check{display:flex;flex-direction:row;align-items:center;gap:.8rem;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-weight:400;cursor:pointer}
+.check input{width:22px;height:22px;accent-color:#111214;flex:none}
+.form .err{color:#b3261e;margin:0;font-weight:500}.note{color:var(--muted);font-size:.85rem;margin:0}
+.card.ok{border-color:#111214;margin-top:1rem}
+a.row:hover{border-color:#8a8d93}
