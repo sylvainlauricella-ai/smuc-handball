@@ -57,9 +57,9 @@ function benevoles() {
 }
 
 
-const KEY = 'smuc-inscriptions';
-const mine = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
-const saveMine = o => { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch {} };
+let MINE = {};
+const mine = () => MINE;
+const saveMine = o => { MINE = o; };
 const fmtLong = d => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', {weekday:'long',day:'numeric',month:'long',year:'numeric'});
 const sortedMatchs = () => [...D.matchs].sort((a, b) => (a.date + a.heure).localeCompare(b.date + b.heure));
 
