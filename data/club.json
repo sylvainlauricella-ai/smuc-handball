@@ -40,14 +40,6 @@
       "texte": "Le club organise des stages de handball à chaque période de vacances. Pour inscrire votre enfant, contactez Olivier Rossello au 06 26 65 48 12."
     }
   ],
-  "evenements": [
-    {
-      "date": "2027-01-09",
-      "titre": "Match à domicile (exemple, à confirmer)",
-      "lieu": "Lieu à confirmer",
-      "type": "Match"
-    }
-  ],
   "infos": [
     {
       "titre": "Première licence",
@@ -449,7 +441,8 @@
           "mission": "Accueil et installation",
           "places": 2
         }
-      ]
+      ],
+      "groupe": "seniors-1"
     },
     {
       "id": "2027-01-10-seniors-2",
@@ -467,7 +460,8 @@
           "mission": "Buvette",
           "places": 2
         }
-      ]
+      ],
+      "groupe": "seniors-2"
     },
     {
       "id": "2027-01-17-u15-1",
@@ -485,7 +479,8 @@
           "mission": "Transport et accompagnement",
           "places": 3
         }
-      ]
+      ],
+      "groupe": "u15-1"
     }
   ]
 }

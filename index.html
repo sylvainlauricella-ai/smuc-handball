@@ -4,29 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SMUC Handball</title>
-<meta name="description" content="Application de la section handball du SMUC : informations générales, équipes et bénévoles.">
+<meta name="description" content="Application de la section handball du SMUC : événements, groupes, publications et bénévoles.">
 <meta name="theme-color" content="#111214">
+<link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#/infos" aria-label="SMUC Handball, accueil">
-    <img class="mark" src="logo.png" alt="" width="51" height="58">
+  <a class="brand" href="#/evenements" aria-label="SMUC Handball, accueil">
+    <img class="mark" src="logo.png" alt="" width="44" height="50">
     <span><strong>SMUC</strong> Handball</span>
   </a>
-  <nav class="tabs" aria-label="Sections">
-    <a href="#/infos" data-tab="infos">Infos</a>
-    <a href="#/equipes" data-tab="equipes">Équipes</a>
-    <a href="#/benevoles" data-tab="benevoles">Bénévoles</a>
-    <a href="#/inscriptions" data-tab="inscriptions">Inscriptions</a>
-  </nav>
 </header>
+<nav class="tabs" aria-label="Sections">
+  <a href="#/evenements" data-tab="evenements"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Événements</span></a>
+  <a href="#/groupes" data-tab="groupes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.2c2.6.2 4.5 2 4.5 4.8"/></svg><span>Groupes</span></a>
+  <a href="#/actus" data-tab="actus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Actus</span></a>
+  <a href="#/benevoles" data-tab="benevoles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-1.500 5.400-9 10-9 10z"/></svg><span>Bénévoles</span></a>
+  <a href="#/club" data-tab="club"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.500v.1"/></svg><span>Club</span></a>
+</nav>
 <main id="app" tabindex="-1"><p class="loading">Chargement…</p></main>
-<footer class="foot"><span id="foot-contact"></span></footer>
 <script src="app.js"></script>
 </body>
 </html>
