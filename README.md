@@ -14,3 +14,7 @@ Modifier uniquement `data/club.json`. Les champs « À compléter » sont des es
 python3 -m http.server 8000
 ```
 puis ouvrir http://localhost:8000
+
+## Mise à jour automatique FFHandball
+
+Le script `scripts/update_ffhb.py` lit ffhandball.fr (comité des Bouches-du-Rhône + Nationale 3) et écrit `data/ffhb.json` (matchs, résultats, classements du SMUC). Le workflow GitHub Actions `maj-ffhb.yml` l'exécute chaque jour vers 6h et peut être lancé à la main (onglet Actions). Changement de saison : modifier `BASE` dans le script.

@@ -1,486 +1,438 @@
 {
-  "club": {
-    "nom": "SMUC Handball",
-    "slogan": "Section handball du SMUC, Marseille",
-    "contact": {
-      "email": "olivier.rossello@orange.fr",
-      "telephone": "06 26 65 48 12",
-      "adresse": "SMUC, 65 avenue Clot Bey, 13008 Marseille"
-    },
-    "presentation": "Créée en 1941, la section handball du SMUC compte cinq titres de champion de France masculins (1965, 1967, 1969, 1975, 1984) et une Coupe de France (1976). Aujourd'hui, le club propose une école de mini-hand, des équipes jeunes et des équipes seniors masculines en National 3 et en divisions départementales.",
-    "responsables": [
-      {
-        "role": "Président",
-        "nom": "Olivier Rossello",
-        "tel": "06 26 65 48 12",
-        "email": "olivier.rossello@orange.fr"
-      },
-      {
-        "role": "Directeur sportif",
-        "nom": "Dominique Tesoriere",
-        "tel": "06 62 86 45 26",
-        "email": "dotesoriere@yahoo.fr"
-      },
-      {
-        "role": "Trésorier",
-        "nom": "Stéphane Pero"
-      }
-    ],
-    "source": "https://www.smuc.fr/smuc-handball"
+ "club": {
+  "nom": "SMUC Handball",
+  "slogan": "Section handball du SMUC, Marseille",
+  "contact": {
+   "email": "olivier.rossello@orange.fr",
+   "telephone": "06 26 65 48 12",
+   "adresse": "SMUC, 65 avenue Clot Bey, 13008 Marseille"
   },
-  "actualites": [
-    {
-      "date": "2026-12-21",
-      "titre": "Lancement de l'application du club",
-      "texte": "Retrouvez ici les infos du club, les équipes avec leurs créneaux d'entraînement 2026-2027 et l'inscription des bénévoles aux matchs."
-    },
-    {
-      "date": "2026-12-21",
-      "titre": "Stages pendant les vacances scolaires",
-      "texte": "Le club organise des stages de handball à chaque période de vacances. Pour inscrire votre enfant, contactez Olivier Rossello au 06 26 65 48 12."
-    }
+  "presentation": "Créée en 1941, la section handball du SMUC compte cinq titres de champion de France masculins (1965, 1967, 1969, 1975, 1984) et une Coupe de France (1976). Aujourd'hui, le club propose une école de mini-hand, des équipes jeunes et des équipes seniors masculines en National 3 et en divisions départementales.",
+  "responsables": [
+   {
+    "role": "Président",
+    "nom": "Olivier Rossello",
+    "tel": "06 26 65 48 12",
+    "email": "olivier.rossello@orange.fr"
+   },
+   {
+    "role": "Directeur sportif",
+    "nom": "Dominique Tesoriere",
+    "tel": "06 62 86 45 26",
+    "email": "dotesoriere@yahoo.fr"
+   },
+   {
+    "role": "Trésorier",
+    "nom": "Stéphane Pero"
+   }
   ],
-  "infos": [
-    {
-      "titre": "Première licence",
-      "texte": "Certificat médical de la FFHandball, autorisation parentale pour les mineurs, pièce d'identité du parent qui signe, une photo d'identité et la pièce d'identité du joueur."
-    },
-    {
-      "titre": "Renouvellement de licence",
-      "texte": "Attestation du questionnaire de santé (majeur ou mineur). Pour un mineur, ajouter la pièce d'identité du parent qui signe l'autorisation."
-    },
-    {
-      "titre": "Tarifs",
-      "texte": "Droit d'entrée SMUC de 20 € pour les nouveaux adhérents, puis cotisation annuelle SMUC de 15 €. Section : U7 et U9 200 à 250 €, U11 et U13 280 €, U15, U17 et seniors 290 €. Réduction de 50 € pour le personnel et les étudiants d'Aix-Marseille Université, et -10 % dès deux licences."
-    },
-    {
-      "titre": "Séance d'essai",
-      "texte": "Une ou deux séances d'essai sont possibles selon la catégorie. Contactez le club par email avant de venir. Dès 7 ans."
-    },
-    {
-      "titre": "Équipement",
-      "texte": "Baskets adaptées à la salle, short, t-shirt ou maillot de sport."
-    },
-    {
-      "titre": "Règlement intérieur",
-      "texte": "Règlement intérieur de la section handball.",
-      "lien": "https://drive.google.com/file/d/1txDm-34ckKYKbw5sFj9bp5TWa4htYiVR/view?usp=sharing"
-    },
-    {
-      "titre": "Créneaux 2026-2027",
-      "texte": "Planning officiel de toutes les équipes.",
-      "lien": "https://www.smuc.fr/s/Creneaux-saison-2026-2027-1.pdf"
-    }
-  ],
-  "equipes": [
-    {
-      "id": "seniors-1",
-      "nom": "Seniors 1",
-      "categorie": "Seniors",
-      "coach": "Thomas Tesoriere",
-      "entrainements": [
-        {
-          "jour": "Lundi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Bergasse"
-        },
-        {
-          "jour": "Mardi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Bergasse"
-        },
-        {
-          "jour": "Jeudi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Bergasse"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "seniors-2",
-      "nom": "Seniors 2",
-      "categorie": "Seniors",
-      "coach": "Sébastien Lentz",
-      "entrainements": [
-        {
-          "jour": "Lundi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Bergasse"
-        },
-        {
-          "jour": "Mardi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Sylvain Menu"
-        },
-        {
-          "jour": "Vendredi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Sylvain Menu"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "seniors-3",
-      "nom": "Seniors 3",
-      "categorie": "Seniors",
-      "coach": "Benoit Vinstock",
-      "entrainements": [
-        {
-          "jour": "Lundi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Bergasse"
-        },
-        {
-          "jour": "Mardi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Sylvain Menu"
-        },
-        {
-          "jour": "Vendredi",
-          "heure": "20h00-21h30",
-          "lieu": "Salle Sylvain Menu"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u18-1",
-      "nom": "U18 1",
-      "categorie": "Jeunes",
-      "coach": "Maxime Montbarbon",
-      "entrainements": [
-        {
-          "jour": "Lundi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Bergasse"
-        },
-        {
-          "jour": "Mardi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Bergasse"
-        },
-        {
-          "jour": "Jeudi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Bergasse"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u18-2",
-      "nom": "U18 2",
-      "categorie": "Jeunes",
-      "coach": "Zed Layouni",
-      "entrainements": [
-        {
-          "jour": "Mardi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Bergasse"
-        },
-        {
-          "jour": "Jeudi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Bergasse"
-        },
-        {
-          "jour": "Samedi",
-          "heure": "10h30-12h00",
-          "lieu": "Salle Bd Leau · séance spécifique gardiens (SPE GB)"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u15-1",
-      "nom": "U15 1",
-      "categorie": "Jeunes",
-      "coach": "Christophe Badaroux, Corentin Voiseux",
-      "entrainements": [
-        {
-          "jour": "Mardi",
-          "heure": "18h00-20h00",
-          "lieu": "Salle Sylvain Menu"
-        },
-        {
-          "jour": "Mercredi",
-          "heure": "17h00-18h30",
-          "lieu": "Salle Sylvain Menu"
-        },
-        {
-          "jour": "Vendredi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Sylvain Menu"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u15-2",
-      "nom": "U15 2",
-      "categorie": "Jeunes",
-      "coach": "Matthieu Astezan, Gabriele Martin",
-      "entrainements": [
-        {
-          "jour": "Mardi",
-          "heure": "18h00-20h00",
-          "lieu": "Salle Sylvain Menu"
-        },
-        {
-          "jour": "Mercredi",
-          "heure": "17h00-18h30",
-          "lieu": "Salle Sylvain Menu"
-        },
-        {
-          "jour": "Vendredi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Sylvain Menu"
-        },
-        {
-          "jour": "Samedi",
-          "heure": "10h30-12h00",
-          "lieu": "Salle Bd Leau · séance spécifique gardiens (SPE GB)"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u13-1",
-      "nom": "U13 1",
-      "categorie": "Jeunes",
-      "coach": "Sébastien Lentz",
-      "entrainements": [
-        {
-          "jour": "Lundi",
-          "heure": "18h00-20h00",
-          "lieu": "Salle Daumier"
-        },
-        {
-          "jour": "Mercredi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Daumier"
-        },
-        {
-          "jour": "Samedi",
-          "heure": "9h00-10h30",
-          "lieu": "Salle Bd Leau · séance spécifique gardiens (SPE GB)"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u13-2",
-      "nom": "U13 2",
-      "categorie": "Jeunes",
-      "coach": "Alexandre Pero",
-      "entrainements": [
-        {
-          "jour": "Lundi",
-          "heure": "18h00-20h00",
-          "lieu": "Salle Daumier"
-        },
-        {
-          "jour": "Mercredi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Daumier"
-        },
-        {
-          "jour": "Samedi",
-          "heure": "9h00-10h30",
-          "lieu": "Salle Daumier"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u13-3",
-      "nom": "U13 3",
-      "categorie": "Jeunes",
-      "coach": "À confirmer",
-      "entrainements": [
-        {
-          "jour": "Lundi",
-          "heure": "18h00-20h00",
-          "lieu": "Salle Daumier"
-        },
-        {
-          "jour": "Mercredi",
-          "heure": "18h30-20h00",
-          "lieu": "Salle Daumier"
-        },
-        {
-          "jour": "Samedi",
-          "heure": "9h00-10h30",
-          "lieu": "Salle Daumier"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u11-1",
-      "nom": "U11 (Enzo Billoux)",
-      "categorie": "Jeunes",
-      "coach": "Enzo Billoux",
-      "entrainements": [
-        {
-          "jour": "Mercredi",
-          "heure": "17h00-18h30",
-          "lieu": "Salle Daumier"
-        },
-        {
-          "jour": "Samedi",
-          "heure": "9h00-10h30",
-          "lieu": "Salle Bd Leau · séance spécifique gardiens (SPE GB)"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "u11-2",
-      "nom": "U11 (Mathis Safou)",
-      "categorie": "Jeunes",
-      "coach": "Mathis Safou",
-      "entrainements": [
-        {
-          "jour": "Mercredi",
-          "heure": "17h00-18h30",
-          "lieu": "Salle Daumier"
-        },
-        {
-          "jour": "Samedi",
-          "heure": "10h30-12h00",
-          "lieu": "Salle Daumier"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    },
-    {
-      "id": "mini",
-      "nom": "U7 / U9 / Baby",
-      "categorie": "École de hand",
-      "coach": "Sébastien Lentz, Bastide, Malonga",
-      "entrainements": [
-        {
-          "jour": "Samedi",
-          "heure": "11h00-13h00",
-          "lieu": "Salle Bergasse"
-        }
-      ],
-      "matchs": [],
-      "effectif": []
-    }
-  ],
-  "benevoles": {
-    "intro": "Le club vit grâce à ses bénévoles. Chaque match à domicile demande une petite équipe : voici les missions et les prochains besoins.",
-    "missions": [
-      {
-        "nom": "Table de marque",
-        "detail": "Chronomètre et feuille de match. Formation assurée avant la première fois."
-      },
-      {
-        "nom": "Buvette",
-        "detail": "Préparation et service avant, pendant et après le match."
-      },
-      {
-        "nom": "Accueil et installation",
-        "detail": "Mise en place de la salle, accueil des équipes et des arbitres."
-      },
-      {
-        "nom": "Transport et accompagnement",
-        "detail": "Covoiturage des jeunes lors des déplacements."
-      },
-      {
-        "nom": "Événements",
-        "detail": "Tournois, soirées, stand de rentrée."
-      }
-    ],
-    "contact": "olivier.rossello@orange.fr",
-    "documents": [
-      {
-        "titre": "Guide de la table de marque",
-        "url": ""
-      },
-      {
-        "titre": "Charte du bénévole",
-        "url": ""
-      }
-    ]
+  "source": "https://www.smuc.fr/smuc-handball"
+ },
+ "actualites": [
+  {
+   "date": "2026-12-21",
+   "titre": "Lancement de l'application du club",
+   "texte": "Retrouvez ici les infos du club, les équipes avec leurs créneaux d'entraînement 2026-2027 et l'inscription des bénévoles aux matchs."
   },
-  "matchs": [
+  {
+   "date": "2026-12-21",
+   "titre": "Stages pendant les vacances scolaires",
+   "texte": "Le club organise des stages de handball à chaque période de vacances. Pour inscrire votre enfant, contactez Olivier Rossello au 06 26 65 48 12."
+  }
+ ],
+ "infos": [
+  {
+   "titre": "Première licence",
+   "texte": "Certificat médical de la FFHandball, autorisation parentale pour les mineurs, pièce d'identité du parent qui signe, une photo d'identité et la pièce d'identité du joueur."
+  },
+  {
+   "titre": "Renouvellement de licence",
+   "texte": "Attestation du questionnaire de santé (majeur ou mineur). Pour un mineur, ajouter la pièce d'identité du parent qui signe l'autorisation."
+  },
+  {
+   "titre": "Tarifs",
+   "texte": "Droit d'entrée SMUC de 20 € pour les nouveaux adhérents, puis cotisation annuelle SMUC de 15 €. Section : U7 et U9 200 à 250 €, U11 et U13 280 €, U15, U17 et seniors 290 €. Réduction de 50 € pour le personnel et les étudiants d'Aix-Marseille Université, et -10 % dès deux licences."
+  },
+  {
+   "titre": "Séance d'essai",
+   "texte": "Une ou deux séances d'essai sont possibles selon la catégorie. Contactez le club par email avant de venir. Dès 7 ans."
+  },
+  {
+   "titre": "Équipement",
+   "texte": "Baskets adaptées à la salle, short, t-shirt ou maillot de sport."
+  },
+  {
+   "titre": "Règlement intérieur",
+   "texte": "Règlement intérieur de la section handball.",
+   "lien": "https://drive.google.com/file/d/1txDm-34ckKYKbw5sFj9bp5TWa4htYiVR/view?usp=sharing"
+  },
+  {
+   "titre": "Créneaux 2026-2027",
+   "texte": "Planning officiel de toutes les équipes.",
+   "lien": "https://www.smuc.fr/s/Creneaux-saison-2026-2027-1.pdf"
+  }
+ ],
+ "equipes": [
+  {
+   "id": "seniors-1",
+   "nom": "Seniors 1",
+   "categorie": "Seniors",
+   "coach": "Thomas Tesoriere",
+   "entrainements": [
     {
-      "id": "2027-01-09-seniors-1",
-      "date": "2027-01-09",
-      "heure": "20:30",
-      "equipe": "Seniors 1",
-      "adversaire": "Match d'exemple, à confirmer",
-      "lieu": "Lieu à confirmer",
-      "missions": [
-        {
-          "mission": "Table de marque",
-          "places": 2
-        },
-        {
-          "mission": "Buvette",
-          "places": 3
-        },
-        {
-          "mission": "Accueil et installation",
-          "places": 2
-        }
-      ],
-      "groupe": "seniors-1"
+     "jour": "Lundi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Bergasse"
     },
     {
-      "id": "2027-01-10-seniors-2",
-      "date": "2027-01-10",
-      "heure": "15:00",
-      "equipe": "Seniors 2",
-      "adversaire": "Match d'exemple, à confirmer",
-      "lieu": "Lieu à confirmer",
-      "missions": [
-        {
-          "mission": "Table de marque",
-          "places": 2
-        },
-        {
-          "mission": "Buvette",
-          "places": 2
-        }
-      ],
-      "groupe": "seniors-2"
+     "jour": "Mardi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Bergasse"
     },
     {
-      "id": "2027-01-17-u15-1",
-      "date": "2027-01-17",
-      "heure": "14:00",
-      "equipe": "U15 1",
-      "adversaire": "Match d'exemple, à confirmer",
-      "lieu": "Lieu à confirmer",
-      "missions": [
-        {
-          "mission": "Table de marque",
-          "places": 1
-        },
-        {
-          "mission": "Transport et accompagnement",
-          "places": 3
-        }
-      ],
-      "groupe": "u15-1"
+     "jour": "Jeudi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Bergasse"
     }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "seniors-2",
+   "nom": "Seniors 2",
+   "categorie": "Seniors",
+   "coach": "Sébastien Lentz",
+   "entrainements": [
+    {
+     "jour": "Lundi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Bergasse"
+    },
+    {
+     "jour": "Mardi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Sylvain Menu"
+    },
+    {
+     "jour": "Vendredi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Sylvain Menu"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "seniors-3",
+   "nom": "Seniors 3",
+   "categorie": "Seniors",
+   "coach": "Benoit Vinstock",
+   "entrainements": [
+    {
+     "jour": "Lundi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Bergasse"
+    },
+    {
+     "jour": "Mardi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Sylvain Menu"
+    },
+    {
+     "jour": "Vendredi",
+     "heure": "20h00-21h30",
+     "lieu": "Salle Sylvain Menu"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u18-1",
+   "nom": "U18 1",
+   "categorie": "Jeunes",
+   "coach": "Maxime Montbarbon",
+   "entrainements": [
+    {
+     "jour": "Lundi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Bergasse"
+    },
+    {
+     "jour": "Mardi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Bergasse"
+    },
+    {
+     "jour": "Jeudi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Bergasse"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u18-2",
+   "nom": "U18 2",
+   "categorie": "Jeunes",
+   "coach": "Zed Layouni",
+   "entrainements": [
+    {
+     "jour": "Mardi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Bergasse"
+    },
+    {
+     "jour": "Jeudi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Bergasse"
+    },
+    {
+     "jour": "Samedi",
+     "heure": "10h30-12h00",
+     "lieu": "Salle Bd Leau · séance spécifique gardiens (SPE GB)"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u15-1",
+   "nom": "U15 1",
+   "categorie": "Jeunes",
+   "coach": "Christophe Badaroux, Corentin Voiseux",
+   "entrainements": [
+    {
+     "jour": "Mardi",
+     "heure": "18h00-20h00",
+     "lieu": "Salle Sylvain Menu"
+    },
+    {
+     "jour": "Mercredi",
+     "heure": "17h00-18h30",
+     "lieu": "Salle Sylvain Menu"
+    },
+    {
+     "jour": "Vendredi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Sylvain Menu"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u15-2",
+   "nom": "U15 2",
+   "categorie": "Jeunes",
+   "coach": "Matthieu Astezan, Gabriele Martin",
+   "entrainements": [
+    {
+     "jour": "Mardi",
+     "heure": "18h00-20h00",
+     "lieu": "Salle Sylvain Menu"
+    },
+    {
+     "jour": "Mercredi",
+     "heure": "17h00-18h30",
+     "lieu": "Salle Sylvain Menu"
+    },
+    {
+     "jour": "Vendredi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Sylvain Menu"
+    },
+    {
+     "jour": "Samedi",
+     "heure": "10h30-12h00",
+     "lieu": "Salle Bd Leau · séance spécifique gardiens (SPE GB)"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u13-1",
+   "nom": "U13 1",
+   "categorie": "Jeunes",
+   "coach": "Sébastien Lentz",
+   "entrainements": [
+    {
+     "jour": "Lundi",
+     "heure": "18h00-20h00",
+     "lieu": "Salle Daumier"
+    },
+    {
+     "jour": "Mercredi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Daumier"
+    },
+    {
+     "jour": "Samedi",
+     "heure": "9h00-10h30",
+     "lieu": "Salle Bd Leau · séance spécifique gardiens (SPE GB)"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u13-2",
+   "nom": "U13 2",
+   "categorie": "Jeunes",
+   "coach": "Alexandre Pero",
+   "entrainements": [
+    {
+     "jour": "Lundi",
+     "heure": "18h00-20h00",
+     "lieu": "Salle Daumier"
+    },
+    {
+     "jour": "Mercredi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Daumier"
+    },
+    {
+     "jour": "Samedi",
+     "heure": "9h00-10h30",
+     "lieu": "Salle Daumier"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u13-3",
+   "nom": "U13 3",
+   "categorie": "Jeunes",
+   "coach": "À confirmer",
+   "entrainements": [
+    {
+     "jour": "Lundi",
+     "heure": "18h00-20h00",
+     "lieu": "Salle Daumier"
+    },
+    {
+     "jour": "Mercredi",
+     "heure": "18h30-20h00",
+     "lieu": "Salle Daumier"
+    },
+    {
+     "jour": "Samedi",
+     "heure": "9h00-10h30",
+     "lieu": "Salle Daumier"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u11-1",
+   "nom": "U11 (Enzo Billoux)",
+   "categorie": "Jeunes",
+   "coach": "Enzo Billoux",
+   "entrainements": [
+    {
+     "jour": "Mercredi",
+     "heure": "17h00-18h30",
+     "lieu": "Salle Daumier"
+    },
+    {
+     "jour": "Samedi",
+     "heure": "9h00-10h30",
+     "lieu": "Salle Bd Leau · séance spécifique gardiens (SPE GB)"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "u11-2",
+   "nom": "U11 (Mathis Safou)",
+   "categorie": "Jeunes",
+   "coach": "Mathis Safou",
+   "entrainements": [
+    {
+     "jour": "Mercredi",
+     "heure": "17h00-18h30",
+     "lieu": "Salle Daumier"
+    },
+    {
+     "jour": "Samedi",
+     "heure": "10h30-12h00",
+     "lieu": "Salle Daumier"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  },
+  {
+   "id": "mini",
+   "nom": "U7 / U9 / Baby",
+   "categorie": "École de hand",
+   "coach": "Sébastien Lentz, Bastide, Malonga",
+   "entrainements": [
+    {
+     "jour": "Samedi",
+     "heure": "11h00-13h00",
+     "lieu": "Salle Bergasse"
+    }
+   ],
+   "matchs": [],
+   "effectif": []
+  }
+ ],
+ "benevoles": {
+  "intro": "Le club vit grâce à ses bénévoles. Chaque match à domicile demande une petite équipe : voici les missions et les prochains besoins.",
+  "missions": [
+   {
+    "nom": "Table de marque",
+    "detail": "Chronomètre et feuille de match. Formation assurée avant la première fois."
+   },
+   {
+    "nom": "Buvette",
+    "detail": "Préparation et service avant, pendant et après le match."
+   },
+   {
+    "nom": "Accueil et installation",
+    "detail": "Mise en place de la salle, accueil des équipes et des arbitres."
+   },
+   {
+    "nom": "Transport et accompagnement",
+    "detail": "Covoiturage des jeunes lors des déplacements."
+   },
+   {
+    "nom": "Événements",
+    "detail": "Tournois, soirées, stand de rentrée."
+   }
+  ],
+  "contact": "olivier.rossello@orange.fr",
+  "documents": [
+   {
+    "titre": "Guide de la table de marque",
+    "url": ""
+   },
+   {
+    "titre": "Charte du bénévole",
+    "url": ""
+   }
   ]
+ },
+ "matchs": [],
+ "missions_match": [
+  {
+   "mission": "Table de marque",
+   "places": 2
+  },
+  {
+   "mission": "Buvette",
+   "places": 3
+  },
+  {
+   "mission": "Accueil et installation",
+   "places": 2
+  }
+ ]
 }

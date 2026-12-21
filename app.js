@@ -1,5 +1,5 @@
 const $app = document.getElementById('app');
-let D = null, EVENTS = [];
+let D = null, EVENTS = [], FF = null;
 const RSVP = {}, TASKS = {};
 let groupeFiltre = 'all';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -17,6 +17,31 @@ const teamColor = e => ({'Seniors':'#111214','Jeunes':'#4b4f58','École de hand'
 const avatar = e => `<span class="avatar" style="background:${teamColor(e)}" aria-hidden="true">${esc(initiales(e.nom))}</span>`;
 const TYPES = {train:'Entraînement',match:'Match'};
 
+
+const SMUC = n => /^SMUC HANDBALL/i.test(n || '');
+function groupesFfhb(c) {
+  const n = c.competition.toLowerCase(), second = c.equipes_smuc.every(x => /\s2$/.test(x)) && c.equipes_smuc.length > 0;
+  if (/nationale 3|1ere division masculine|coupe departementale 13 masculine/.test(n)) return [/nationale/.test(n) ? 'seniors-1' : 'seniors-2'];
+  const m = n.match(/u(18|15|13)/); if (m) return [`u${m[1]}-${second ? 2 : 1}`];
+  if (/u11/.test(n)) return ['u11-1', 'u11-2'];
+  if (/u9/.test(n)) return ['mini'];
+  return [];
+}
+const ffComps = id => (FF ? FF.competitions.filter(c => groupesFfhb(c).includes(id)) : []);
+const ffTime = d => d ? d.slice(11, 16) : '';
+const ffDay = d => d ? d.slice(0, 10) : '';
+function ffMatchs() {
+  if (!FF) return [];
+  const out = [], seen = new Set(), base = (D.matchs || [])[0];
+  FF.competitions.forEach(c => groupesFfhb(c).slice(0, 1).forEach(g => c.matchs.forEach(m => {
+    if (!m.date) return;
+    const home = SMUC(m.domicile), adv = home ? m.exterieur : m.domicile, id = `ff-${g}-${ffDay(m.date)}-${ffTime(m.date).replace(':', '')}-${home ? 'd' : 'e'}`;
+    if (seen.has(id)) return; seen.add(id);
+    out.push({id, type:'match', groupe:g, date:ffDay(m.date), debut:ffTime(m.date), fin:'', titre:`${m.domicile} – ${m.exterieur}`, lieu: m.salle || (home ? 'Salle du club (à confirmer)' : 'Chez ' + adv), missions: home ? D.missions_match : null, competition:c.competition, poule:c.poule, journee:m.journee, score:m.score_dom !== null && m.score_dom !== '' && m.score_dom != null ? `${m.score_dom} – ${m.score_ext}` : ''});
+  })));
+  return out;
+}
+
 function buildEvents() {
   const ev = [], start = new Date(); start.setHours(12, 0, 0, 0);
   const jour = {lundi:1,mardi:2,mercredi:3,jeudi:4,vendredi:5,samedi:6,dimanche:0};
@@ -28,7 +53,7 @@ function buildEvents() {
       ev.push({id:`${e.id}-${iso(day)}-${k}`, type:'train', groupe:e.id, date:iso(day), debut:a, fin:b, titre:`Entraînement ${e.nom}`, lieu:t.lieu});
     }));
   }
-  D.matchs.forEach(m => ev.push({id:m.id, type:'match', groupe:m.groupe, date:m.date, debut:m.heure, fin:'', titre:`${m.equipe} · ${m.adversaire}`, lieu:m.lieu, missions:m.missions}));
+  ffMatchs().forEach(m => ev.push(m));
   const today = iso(start);
   const now = new Date(), hm = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}`;
   return ev.filter(x => x.date > today || (x.date === today && x.debut.padStart(5,'0') >= hm)).sort((a, b) => (a.date + a.debut).localeCompare(b.date + b.debut));
@@ -53,7 +78,7 @@ function evenements() {
   return `<h1>Événements</h1>
   <div class="filters scroll" role="group" aria-label="Filtrer par groupe">${chips.map(c => `<button class="chip" data-g="${esc(c.id)}" aria-pressed="${c.id === groupeFiltre}">${esc(c.nom)}</button>`).join('')}</div>
   ${html || '<p class="todo">Aucun événement à venir pour ce groupe.</p>'}
-  <p class="note">Entraînements générés d'après le planning 2026-2027. Les matchs sont des exemples à confirmer.</p>`;
+  <p class="note">Entraînements générés d'après le planning 2026-2027. Les matchs viennent du site de la FFHandball${FF ? ', mis à jour le ' + esc(new Date(FF.maj).toLocaleDateString('fr-FR', {day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})) : ''}.</p>`;
 }
 
 function evenement(id) {
@@ -101,13 +126,30 @@ function groupes() {
   return `<h1>Groupes</h1>` + cats.map(c => `<h2 class="mois">${esc(c)}</h2><ul class="list">${D.equipes.filter(e => e.categorie === c).map(e => `<li><a class="row" href="#/groupes/${esc(e.id)}">${avatar(e)}<div class="grow"><strong>${esc(e.nom)}</strong><br><small>Coach : ${todo(e.coach)}</small></div><span class="chev" aria-hidden="true">›</span></a></li>`).join('')}</ul>`).join('');
 }
 
+
+function ffBloc(id) {
+  const cs = ffComps(id);
+  if (!cs.length) return '';
+  const fd = d => d ? new Date(d).toLocaleDateString('fr-FR', {day:'numeric',month:'short'}) : 'date à fixer';
+  return `<h2 class="mois">Championnat (FFHandball)</h2>` + cs.map(c => {
+    const res = c.matchs.filter(m => m.score_dom !== null && m.score_dom !== '' && m.score_dom !== undefined).slice(-5).reverse();
+    const cl = c.classement, i = cl.findIndex(x => SMUC(x.equipe) && c.equipes_smuc.includes(x.equipe));
+    const rows = cl.length > 8 && i >= 0 ? cl.slice(Math.max(0, i - 2), i + 3) : cl;
+    return `<section class="card ff"><h3>${esc(c.competition)}</h3><p class="note" style="margin-top:0">${esc(c.poule)}</p>
+    ${res.length ? `<h4>Derniers résultats</h4><ul class="res">${res.map(m => `<li><span>${esc(fd(m.date))}</span><span class="eq">${esc(m.domicile)} – ${esc(m.exterieur)}</span><b>${esc(m.score_dom)} – ${esc(m.score_ext)}</b></li>`).join('')}</ul>` : ''}
+    ${rows.length ? `<h4>Classement</h4><table class="cl"><thead><tr><th>#</th><th>Équipe</th><th>Pts</th><th>J</th><th>Diff</th></tr></thead><tbody>${rows.map(x => `<tr${SMUC(x.equipe) ? ' class="me"' : ''}><td>${esc(x.rang)}</td><td>${esc(x.equipe)}</td><td>${esc(x.pts)}</td><td>${esc(x.j)}</td><td>${esc(x.diff)}</td></tr>`).join('')}</tbody></table>` : ''}
+    <p class="note"><a href="${esc(c.url)}" target="_blank" rel="noopener">Voir sur ffhandball.fr</a></p></section>`;
+  }).join('') + `<p class="note">Données FFHandball, mises à jour automatiquement (dernière : ${esc(new Date(FF.maj).toLocaleString('fr-FR', {dateStyle:'long', timeStyle:'short'}))}).</p>`;
+}
+
 function groupe(id) {
   const e = grp(id);
   if (!e) return `<a class="back" href="#/groupes">← Groupes</a><p>Groupe introuvable.</p>`;
-  const evs = EVENTS.filter(x => x.groupe === id).slice(0, 8);
+  const all = EVENTS.filter(x => x.groupe === id), evs = [...all.filter(x => x.type === 'match').slice(0, 4), ...all.filter(x => x.type !== 'match').slice(0, 4)].sort((a, b) => (a.date + a.debut).localeCompare(b.date + b.debut));
   return `<a class="back" href="#/groupes">← Groupes</a>
   <section class="gh">${avatar(e)}<div><h1>${esc(e.nom)}</h1><span class="tag">${esc(e.categorie)}</span></div></section>
   <section class="card"><dl><dt>Coach</dt><dd>${todo(e.coach)}</dd><dt>Entraînements</dt><dd>${e.entrainements.map(t => `${esc(t.jour)} ${esc(t.heure)}<br><small>${esc(t.lieu)}</small>`).join('<br>')}</dd></dl></section>
+  ${ffBloc(id)}
   <h2 class="mois">Prochains événements</h2>
   ${evs.map(eventCard).join('') || '<p class="todo">Aucun événement.</p>'}`;
 }
@@ -154,6 +196,8 @@ function route() {
   if (!document.body.dataset.keep) window.scrollTo(0, 0);
 }
 
-fetch('data/club.json').then(r => r.json()).then(d => { D = d; EVENTS = buildEvents(); route(); })
+fetch('data/club.json').then(r => r.json())
+  .then(d => { D = d; return fetch('data/ffhb.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null); })
+  .then(f => { FF = f; EVENTS = buildEvents(); route(); })
   .catch(() => { $app.innerHTML = '<p>Impossible de charger les données du club.</p>'; });
 window.addEventListener('hashchange', route);
