@@ -14,9 +14,12 @@ function infos() {
   <h2>Prochains événements</h2>
   <ul class="list">${evts.map(e => `<li class="row">${dbox(e.date)}<div class="grow"><strong>${esc(e.titre)}</strong><br><small>${esc(e.type)} · ${todo(e.lieu)}</small></div></li>`).join('')}</ul>
   <h2>Infos pratiques</h2>
-  <div class="grid">${D.infos.map(i => `<div class="card"><h3>${esc(i.titre)}</h3><p>${esc(i.texte)}</p></div>`).join('')}</div>
+  <div class="grid">${D.infos.map(i => `<div class="card"><h3>${esc(i.titre)}</h3><p>${esc(i.texte)}</p>${i.lien ? `<p><a href="${esc(i.lien)}" target="_blank" rel="noopener">Ouvrir le document</a></p>` : ''}</div>`).join('')}</div>
   <h2>Contact</h2>
-  <div class="card"><dl><dt>Email</dt><dd><a href="mailto:${esc(c.contact.email)}">${esc(c.contact.email)}</a></dd><dt>Téléphone</dt><dd>${esc(c.contact.telephone)}</dd><dt>Adresse</dt><dd>${esc(c.contact.adresse)}</dd></dl></div>`;
+  <div class="card"><dl><dt>Email</dt><dd><a href="mailto:${esc(c.contact.email)}">${esc(c.contact.email)}</a></dd><dt>Téléphone</dt><dd>${esc(c.contact.telephone)}</dd><dt>Adresse</dt><dd>${esc(c.contact.adresse)}</dd></dl></div>
+  <h2>Responsables</h2>
+  <div class="grid">${c.responsables.map(r => `<div class="card"><span class="tag">${esc(r.role)}</span><h3>${esc(r.nom)}</h3>${r.tel ? `<p><a href="tel:${esc(r.tel.replace(/ /g,''))}">${esc(r.tel)}</a></p>` : ''}${r.email ? `<p><a href="mailto:${esc(r.email)}">${esc(r.email)}</a></p>` : ''}</div>`).join('')}</div>
+  <p class="date" style="margin-top:1rem">Source : <a href="${esc(c.source)}">smuc.fr</a></p>`;
 }
 
 let filtre = 'Tous';
