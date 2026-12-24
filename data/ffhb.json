@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T05:44+00:00",
+ "maj": "2026-12-24T05:46+00:00",
  "competitions": [
   {
    "competition": "Coupe Departementale 13 Masculine Saison 2026-2027",
@@ -11,7 +11,7 @@
    "classement": [
     {
      "rang": "1",
-     "equipe": "ASPTT MARSEILLE",
+     "equipe": "GARDANNE SIMIANE HANDBALL",
      "pts": "3",
      "j": "1",
      "g": "1",
@@ -23,42 +23,114 @@
     },
     {
      "rang": "2",
-     "equipe": "CS MARSEILLE PROVENCE HB",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
+     "equipe": "ASPTT MARSEILLE",
+     "pts": "3",
+     "j": "1",
+     "g": "1",
      "n": "0",
      "p": "0",
-     "bp": "0",
+     "bp": "20",
      "bc": "0",
-     "diff": "0"
+     "diff": "20"
     },
     {
      "rang": "3",
-     "equipe": "SMUC HANDBALL",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
+     "equipe": "LANCON HANDBALL",
+     "pts": "3",
+     "j": "1",
+     "g": "1",
      "n": "0",
      "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
+     "bp": "39",
+     "bc": "31",
+     "diff": "8"
     },
     {
      "rang": "4",
-     "equipe": "GARDANNE SIMIANE HANDBALL",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
+     "equipe": "HANDBALL SAINT MARTINOIS",
+     "pts": "3",
+     "j": "1",
+     "g": "1",
      "n": "0",
      "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
+     "bp": "22",
+     "bc": "14",
+     "diff": "8"
     },
     {
      "rang": "5",
+     "equipe": "HANDBALL COTE BLEUE",
+     "pts": "3",
+     "j": "1",
+     "g": "1",
+     "n": "0",
+     "p": "0",
+     "bp": "30",
+     "bc": "25",
+     "diff": "5"
+    },
+    {
+     "rang": "6",
+     "equipe": "EGUILLES CLUB OMNISPORTS",
+     "pts": "3",
+     "j": "1",
+     "g": "1",
+     "n": "0",
+     "p": "0",
+     "bp": "23",
+     "bc": "22",
+     "diff": "1"
+    },
+    {
+     "rang": "7",
+     "equipe": "HANDBALL CLUB LA FARE",
+     "pts": "1",
+     "j": "1",
+     "g": "0",
+     "n": "0",
+     "p": "1",
+     "bp": "22",
+     "bc": "23",
+     "diff": "-1"
+    },
+    {
+     "rang": "8",
+     "equipe": "ROGNAC VELAUX COUDOUX HANDBALL",
+     "pts": "1",
+     "j": "1",
+     "g": "0",
+     "n": "0",
+     "p": "1",
+     "bp": "25",
+     "bc": "30",
+     "diff": "-5"
+    },
+    {
+     "rang": "9",
+     "equipe": "SMUC HANDBALL",
+     "pts": "1",
+     "j": "1",
+     "g": "0",
+     "n": "0",
+     "p": "1",
+     "bp": "31",
+     "bc": "39",
+     "diff": "-8"
+    },
+    {
+     "rang": "10",
+     "equipe": "CS MARSEILLE PROVENCE HB",
+     "pts": "1",
+     "j": "1",
+     "g": "0",
+     "n": "0",
+     "p": "1",
+     "bp": "14",
+     "bc": "22",
+     "diff": "-8"
+    },
+    {
+     "rang": "11",
      "equipe": "ALLAUCH HANDBALL",
      "pts": "0",
      "j": "0",
@@ -70,7 +142,7 @@
      "diff": "0"
     },
     {
-     "rang": "6",
+     "rang": "12",
      "equipe": "MARIGNANE HANDBALL 96 - 2",
      "pts": "0",
      "j": "0",
@@ -82,80 +154,8 @@
      "diff": "0"
     },
     {
-     "rang": "7",
-     "equipe": "SUD ACTION MARSEILLE",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
-     "n": "0",
-     "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
-    },
-    {
-     "rang": "8",
-     "equipe": "HANDBALL COTE BLEUE",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
-     "n": "0",
-     "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
-    },
-    {
-     "rang": "9",
-     "equipe": "EGUILLES CLUB OMNISPORTS",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
-     "n": "0",
-     "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
-    },
-    {
-     "rang": "10",
-     "equipe": "ROGNAC VELAUX COUDOUX HANDBALL",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
-     "n": "0",
-     "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
-    },
-    {
-     "rang": "11",
-     "equipe": "HANDBALL SAINT MARTINOIS",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
-     "n": "0",
-     "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
-    },
-    {
-     "rang": "12",
-     "equipe": "SALON HANDBALL CLUB PROVENCE",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
-     "n": "0",
-     "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
-    },
-    {
      "rang": "13",
-     "equipe": "LANCON HANDBALL",
+     "equipe": "SUD ACTION MARSEILLE",
      "pts": "0",
      "j": "0",
      "g": "0",
@@ -179,18 +179,6 @@
     },
     {
      "rang": "15",
-     "equipe": "HANDBALL CLUB LA FARE",
-     "pts": "0",
-     "j": "0",
-     "g": "0",
-     "n": "0",
-     "p": "0",
-     "bp": "0",
-     "bc": "0",
-     "diff": "0"
-    },
-    {
-     "rang": "16",
      "equipe": "SAINT MITRE HANDBALL",
      "pts": "0",
      "j": "0",
@@ -202,8 +190,20 @@
      "diff": "0"
     },
     {
-     "rang": "17",
+     "rang": "16",
      "equipe": "PELIC'HAND CLUB",
+     "pts": "0",
+     "j": "1",
+     "g": "0",
+     "n": "0",
+     "p": "1",
+     "bp": "0",
+     "bc": "20",
+     "diff": "-20"
+    },
+    {
+     "rang": "17",
+     "equipe": "SALON HANDBALL CLUB PROVENCE",
      "pts": "0",
      "j": "1",
      "g": "0",
@@ -220,8 +220,8 @@
      "journee": "1",
      "domicile": "SMUC HANDBALL",
      "exterieur": "LANCON HANDBALL",
-     "score_dom": null,
-     "score_ext": null,
+     "score_dom": "31",
+     "score_ext": "39",
      "salle": ""
     }
    ]
@@ -676,15 +676,6 @@
     },
     {
      "date": null,
-     "journee": "15",
-     "domicile": "SMUC HANDBALL 2",
-     "exterieur": "GARDANNE SIMIANE HANDBALL 2",
-     "score_dom": null,
-     "score_ext": null,
-     "salle": ""
-    },
-    {
-     "date": null,
      "journee": "16",
      "domicile": "CS MARSEILLE PROVENCE HB 2",
      "exterieur": "SMUC HANDBALL 2",
@@ -792,6 +783,15 @@
      "salle": ""
     },
     {
+     "date": "2027-03-21T14:00:00+01:00",
+     "journee": "15",
+     "domicile": "SMUC HANDBALL 2",
+     "exterieur": "GARDANNE SIMIANE HANDBALL 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
      "date": "2027-04-11T09:30:00+02:00",
      "journee": "17",
      "domicile": "SMUC HANDBALL 2",
@@ -861,26 +861,26 @@
     {
      "rang": "5",
      "equipe": "HANDBALL CLUB PERTUIS",
-     "pts": "7",
-     "j": "5",
-     "g": "1",
-     "n": "0",
-     "p": "4",
-     "bp": "167",
-     "bc": "172",
-     "diff": "-5"
-    },
-    {
-     "rang": "6",
-     "equipe": "HANDBALL CLUB ARLESIEN",
-     "pts": "5",
+     "pts": "4",
      "j": "5",
      "g": "0",
      "n": "0",
      "p": "5",
-     "bp": "133",
-     "bc": "219",
-     "diff": "-86"
+     "bp": "120",
+     "bc": "144",
+     "diff": "-24"
+    },
+    {
+     "rang": "6",
+     "equipe": "HANDBALL CLUB ARLESIEN",
+     "pts": "4",
+     "j": "5",
+     "g": "0",
+     "n": "0",
+     "p": "5",
+     "bp": "105",
+     "bc": "172",
+     "diff": "-67"
     },
     {
      "rang": "7",
@@ -896,15 +896,6 @@
     }
    ],
    "matchs": [
-    {
-     "date": null,
-     "journee": "12",
-     "domicile": "SMUC HANDBALL",
-     "exterieur": "CCS HANDBALL PORT DE BOUC",
-     "score_dom": null,
-     "score_ext": null,
-     "salle": ""
-    },
     {
      "date": null,
      "journee": "13",
@@ -982,6 +973,15 @@
      "journee": "10",
      "domicile": "HANDBALL CLUB ARLESIEN",
      "exterieur": "SMUC HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-02-14T16:00:00+01:00",
+     "journee": "12",
+     "domicile": "SMUC HANDBALL",
+     "exterieur": "CCS HANDBALL PORT DE BOUC",
      "score_dom": null,
      "score_ext": null,
      "salle": ""
@@ -1591,15 +1591,6 @@
     },
     {
      "date": null,
-     "journee": "13",
-     "domicile": "SMUC HANDBALL 2",
-     "exterieur": "HANDBALL CLUB ARLESIEN",
-     "score_dom": null,
-     "score_ext": null,
-     "salle": ""
-    },
-    {
-     "date": null,
      "journee": "14",
      "domicile": "CS MARSEILLE PROVENCE HB",
      "exterieur": "SMUC HANDBALL 2",
@@ -1684,6 +1675,15 @@
      "journee": "11",
      "domicile": "SMUC HANDBALL 2",
      "exterieur": "ALLAUCH HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-03-14T15:00:00+01:00",
+     "journee": "13",
+     "domicile": "SMUC HANDBALL 2",
+     "exterieur": "HANDBALL CLUB ARLESIEN",
      "score_dom": null,
      "score_ext": null,
      "salle": ""
@@ -1930,15 +1930,6 @@
    "matchs": [
     {
      "date": null,
-     "journee": "12",
-     "domicile": "SMUC HANDBALL",
-     "exterieur": "ATHLETIC CLUB LA CIOTAT",
-     "score_dom": null,
-     "score_ext": null,
-     "salle": ""
-    },
-    {
-     "date": null,
      "journee": "13",
      "domicile": "ALLAUCH HANDBALL",
      "exterieur": "SMUC HANDBALL",
@@ -2077,6 +2068,15 @@
      "journee": "11",
      "domicile": "CHATEAUNEUF HANDBALL",
      "exterieur": "SMUC HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-02-07T09:00:00+01:00",
+     "journee": "12",
+     "domicile": "SMUC HANDBALL",
+     "exterieur": "ATHLETIC CLUB LA CIOTAT",
      "score_dom": null,
      "score_ext": null,
      "salle": ""
@@ -2267,6 +2267,150 @@
    ]
   },
   {
+   "competition": "U13 Masculins  Departementale",
+   "poule": "SECTEUR OUEST DE 13 A 17",
+   "equipes_smuc": [
+    "SMUC HANDBALL 2"
+   ],
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u13-masculins-departementale-32744/poule-203922/",
+   "classement": [
+    {
+     "rang": "1",
+     "equipe": "CS MARSEILLE PROVENCE HB 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "2",
+     "equipe": "SMUC HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "3",
+     "equipe": "ASPTT MARSEILLE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "4",
+     "equipe": "VITROLLES HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "5",
+     "equipe": "HBS CASSIS CARNOUX ROQUEFORT LA BEDOULE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    }
+   ],
+   "matchs": [
+    {
+     "date": null,
+     "journee": "2",
+     "domicile": "HBS CASSIS CARNOUX ROQUEFORT LA BEDOULE",
+     "exterieur": "SMUC HANDBALL 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": null,
+     "journee": "4",
+     "domicile": "CS MARSEILLE PROVENCE HB 2",
+     "exterieur": "SMUC HANDBALL 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": null,
+     "journee": "4",
+     "domicile": "SMUC HANDBALL 2",
+     "exterieur": "ASPTT MARSEILLE",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": null,
+     "journee": "6",
+     "domicile": "VITROLLES HANDBALL 2",
+     "exterieur": "SMUC HANDBALL 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": null,
+     "journee": "6",
+     "domicile": "SMUC HANDBALL 2",
+     "exterieur": "CS MARSEILLE PROVENCE HB 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-01-09T17:00:00+01:00",
+     "journee": "1",
+     "domicile": "ASPTT MARSEILLE",
+     "exterieur": "SMUC HANDBALL 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-02-07T11:00:00+01:00",
+     "journee": "3",
+     "domicile": "SMUC HANDBALL 2",
+     "exterieur": "VITROLLES HANDBALL 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-03-14T13:00:00+01:00",
+     "journee": "5",
+     "domicile": "SMUC HANDBALL 2",
+     "exterieur": "HBS CASSIS CARNOUX ROQUEFORT LA BEDOULE",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    }
+   ]
+  },
+  {
    "competition": "U11 Mixtes Departemental",
    "poule": "POULE 4",
    "equipes_smuc": [
@@ -2406,6 +2550,180 @@
      "exterieur": "ALLAUCH HANDBALL",
      "score_dom": "17",
      "score_ext": "21",
+     "salle": ""
+    }
+   ]
+  },
+  {
+   "competition": "U11 Mixtes Departemental",
+   "poule": "POULE 4",
+   "equipes_smuc": [
+    "SMUC HANDBALL"
+   ],
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixtes-departemental-33245/poule-204201/",
+   "classement": [
+    {
+     "rang": "1",
+     "equipe": "PROVENCE AIX UNIVERSITE CLUB HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "2",
+     "equipe": "SMUC HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "3",
+     "equipe": "CAUZ HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "4",
+     "equipe": "SUD ACTION MARSEILLE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "5",
+     "equipe": "EGUILLES CLUB OMNISPORTS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "6",
+     "equipe": "BVHC PEYROLLAIS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    }
+   ],
+   "matchs": [
+    {
+     "date": null,
+     "journee": "2",
+     "domicile": "BVHC PEYROLLAIS",
+     "exterieur": "SMUC HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": null,
+     "journee": "3",
+     "domicile": "EGUILLES CLUB OMNISPORTS",
+     "exterieur": "SMUC HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": null,
+     "journee": "3",
+     "domicile": "SUD ACTION MARSEILLE",
+     "exterieur": "SMUC HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-01-09T14:00:00+01:00",
+     "journee": "1",
+     "domicile": "SMUC HANDBALL",
+     "exterieur": "CAUZ HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-01-09T14:00:00+01:00",
+     "journee": "1",
+     "domicile": "SMUC HANDBALL",
+     "exterieur": "PROVENCE AIX UNIVERSITE CLUB HANDBALL 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-02-14T10:00:00+01:00",
+     "journee": "4",
+     "domicile": "PROVENCE AIX UNIVERSITE CLUB HANDBALL 2",
+     "exterieur": "SMUC HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-02-14T10:45:00+01:00",
+     "journee": "4",
+     "domicile": "SMUC HANDBALL",
+     "exterieur": "EGUILLES CLUB OMNISPORTS",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-03-14T11:00:00+01:00",
+     "journee": "5",
+     "domicile": "SMUC HANDBALL",
+     "exterieur": "BVHC PEYROLLAIS",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-03-21T10:00:00+01:00",
+     "journee": "6",
+     "domicile": "SMUC HANDBALL",
+     "exterieur": "SUD ACTION MARSEILLE",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-03-21T10:00:00+01:00",
+     "journee": "6",
+     "domicile": "SMUC HANDBALL",
+     "exterieur": "CAUZ HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
      "salle": ""
     }
    ]
@@ -3342,6 +3660,147 @@
      "exterieur": "SMUC HANDBALL",
      "score_dom": "6",
      "score_ext": "10",
+     "salle": ""
+    }
+   ]
+  },
+  {
+   "competition": "U11 Mixtes Confirmes",
+   "poule": "POULE UNIQUE",
+   "equipes_smuc": [
+    "SMUC HANDBALL"
+   ],
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/u11-mixtes-confirmes-33379/poule-204588/",
+   "classement": [
+    {
+     "rang": "1",
+     "equipe": "GARDANNE SIMIANE HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "2",
+     "equipe": "GARDANNE SIMIANE HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "3",
+     "equipe": "HANDBALL COTE BLEUE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "4",
+     "equipe": "SMUC HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "5",
+     "equipe": "UNION PAYS D'AIX BOUC HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "6",
+     "equipe": "SALON HANDBALL CLUB PROVENCE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "7",
+     "equipe": "MIRAMAS HANDBALL OUEST PROVENCE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "8",
+     "equipe": "HANDBALL CLUB TRETSOIS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "9",
+     "equipe": "HANDBALL CLUB ORGONNAIS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "10",
+     "equipe": "HANDBALL CLUB LA FARE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    }
+   ],
+   "matchs": [
+    {
+     "date": null,
+     "journee": "1",
+     "domicile": "UNION PAYS D'AIX BOUC HANDBALL",
+     "exterieur": "SMUC HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
      "salle": ""
     }
    ]
@@ -6044,6 +6503,949 @@
    ]
   },
   {
+   "competition": "Plateau U9 Mixtes",
+   "poule": "POULE UNIQUE",
+   "equipes_smuc": [
+    "SMUC HANDBALL",
+    "SMUC HANDBALL 2"
+   ],
+   "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/plateau-u9-mixtes-33461/poule-204615/",
+   "classement": [
+    {
+     "rang": "1",
+     "equipe": "CS MARSEILLE PROVENCE HB",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "2",
+     "equipe": "CS MARSEILLE PROVENCE HB 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "3",
+     "equipe": "CS MARSEILLE PROVENCE HB 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "4",
+     "equipe": "GARDANNE SIMIANE HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "5",
+     "equipe": "PROVENCE AIX UNIVERSITE CLUB HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "6",
+     "equipe": "PROVENCE AIX UNIVERSITE CLUB HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "7",
+     "equipe": "PROVENCE AIX UNIVERSITE CLUB HANDBALL 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "8",
+     "equipe": "HANDBALL CLUB ARLESIEN",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "9",
+     "equipe": "CHATEAUNEUF HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "10",
+     "equipe": "CHATEAUNEUF HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "11",
+     "equipe": "CHATEAUNEUF HANDBALL 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "12",
+     "equipe": "ALLAUCH HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "13",
+     "equipe": "ALLAUCH HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "14",
+     "equipe": "ALLAUCH HANDBALL 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "15",
+     "equipe": "HANDBALL COTE BLEUE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "16",
+     "equipe": "HANDBALL COTE BLEUE 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "17",
+     "equipe": "HANDBALL COTE BLEUE 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "18",
+     "equipe": "HANDBALL PLAN DE CUQUES",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "19",
+     "equipe": "HANDBALL PLAN DE CUQUES 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "20",
+     "equipe": "HANDBALL PLAN DE CUQUES 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "21",
+     "equipe": "HANDBALL PLAN DE CUQUES 4",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "22",
+     "equipe": "HANDBALL PLAN DE CUQUES 5",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "23",
+     "equipe": "HANDBALL PLAN DE CUQUES 6",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "24",
+     "equipe": "ATHLETIC CLUB LA CIOTAT",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "25",
+     "equipe": "ATHLETIC CLUB LA CIOTAT 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "26",
+     "equipe": "PAYS AUBAGNE HANDBALL AGGLOMERATION 1",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "27",
+     "equipe": "MARIGNANE HANDBALL 96",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "28",
+     "equipe": "MARIGNANE HANDBALL 96 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "29",
+     "equipe": "MARIGNANE HANDBALL 96 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "30",
+     "equipe": "SMUC HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "31",
+     "equipe": "SMUC HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "32",
+     "equipe": "UNION PAYS D'AIX BOUC HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "33",
+     "equipe": "UNION PAYS D'AIX BOUC HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "34",
+     "equipe": "UNION PAYS D'AIX BOUC HANDBALL 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "35",
+     "equipe": "UNION PAYS D'AIX BOUC HANDBALL 4",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "36",
+     "equipe": "HANDBALL CLUB CADOLIVE BASSIN MINIER",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "37",
+     "equipe": "HANDBALL CLUB CADOLIVE BASSIN MINIER 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "38",
+     "equipe": "HANDBALL CLUB CADOLIVE BASSIN MINIER 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "39",
+     "equipe": "APHB EYGUIERES CLUB",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "40",
+     "equipe": "CAUZ HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "41",
+     "equipe": "CAUZ HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "42",
+     "equipe": "ROGNAC VELAUX COUDOUX HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "43",
+     "equipe": "ROGNAC VELAUX COUDOUX HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "44",
+     "equipe": "ROGNAC VELAUX COUDOUX HANDBALL 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "45",
+     "equipe": "ROGNAC VELAUX COUDOUX HANDBALL 4",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "46",
+     "equipe": "HANDBALL CLUB FOSSEEN",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "47",
+     "equipe": "ISTRES PROVENCE HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "48",
+     "equipe": "ISTRES PROVENCE HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "49",
+     "equipe": "ISTRES PROVENCE HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "50",
+     "equipe": "SALON HANDBALL CLUB PROVENCE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "51",
+     "equipe": "HANDBALL SAINT MARTINOIS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "52",
+     "equipe": "MIRAMAS HANDBALL OUEST PROVENCE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "53",
+     "equipe": "ASPTT MARSEILLE",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "54",
+     "equipe": "MARTIGUES HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "55",
+     "equipe": "MARTIGUES HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "56",
+     "equipe": "EGUILLES CLUB OMNISPORTS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "57",
+     "equipe": "EGUILLES CLUB OMNISPORTS 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "58",
+     "equipe": "VITROLLES HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "59",
+     "equipe": "VITROLLES HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "60",
+     "equipe": "BVHC PEYROLLAIS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "61",
+     "equipe": "BVHC PEYROLLAIS 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "62",
+     "equipe": "LANCON HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "63",
+     "equipe": "LANCON HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "64",
+     "equipe": "PELIC'HAND CLUB",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "65",
+     "equipe": "PELIC'HAND CLUB 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "66",
+     "equipe": "PELIC'HAND CLUB 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "67",
+     "equipe": "HANDBALL CLUB TRETSOIS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "68",
+     "equipe": "CCS HANDBALL PORT DE BOUC",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "69",
+     "equipe": "MARSEILLE NORD HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "70",
+     "equipe": "MARSEILLE NORD HANDBALL 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "71",
+     "equipe": "PENNES MIRABEAU HB",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "72",
+     "equipe": "HANDBALL CLUB SENASSAIS 2",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "73",
+     "equipe": "HANDBALL CLUB SENASSAIS 3",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "74",
+     "equipe": "HANDBALL CLUB ORGONNAIS",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "75",
+     "equipe": "SAINT MITRE HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    },
+    {
+     "rang": "76",
+     "equipe": "GRAVESON HANDBALL",
+     "pts": "0",
+     "j": "0",
+     "g": "0",
+     "n": "0",
+     "p": "0",
+     "bp": "0",
+     "bc": "0",
+     "diff": "0"
+    }
+   ],
+   "matchs": [
+    {
+     "date": "2027-01-17T09:30:00+01:00",
+     "journee": "1",
+     "domicile": "CAUZ HANDBALL 2",
+     "exterieur": "SMUC HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-01-17T09:30:00+01:00",
+     "journee": "1",
+     "domicile": "CAUZ HANDBALL 2",
+     "exterieur": "SMUC HANDBALL 2",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    }
+   ]
+  },
+  {
    "competition": "Nationale 3 Masculine 2026-2027",
    "poule": "POULE 8",
    "equipes_smuc": [
@@ -6054,77 +7456,101 @@
     {
      "rang": "1",
      "equipe": "JACOU CLAPIERS LE CRES HANDBALL",
-     "pts": "26",
-     "j": "10",
-     "g": "7",
+     "pts": "29",
+     "j": "11",
+     "g": "8",
      "n": "2",
      "p": "1",
-     "bp": "363",
-     "bc": "296",
-     "diff": "67"
+     "bp": "411",
+     "bc": "325",
+     "diff": "86"
     },
     {
      "rang": "2",
      "equipe": "ASBTP NICE HANDBALL",
-     "pts": "24",
-     "j": "10",
-     "g": "7",
+     "pts": "27",
+     "j": "11",
+     "g": "8",
      "n": "0",
      "p": "3",
-     "bp": "356",
-     "bc": "337",
-     "diff": "19"
+     "bp": "386",
+     "bc": "366",
+     "diff": "20"
     },
     {
      "rang": "3",
      "equipe": "FRONTIGNAN THAU HANDBALL N3",
-     "pts": "23",
-     "j": "10",
-     "g": "6",
+     "pts": "26",
+     "j": "11",
+     "g": "7",
      "n": "1",
      "p": "3",
-     "bp": "334",
-     "bc": "318",
-     "diff": "16"
+     "bp": "364",
+     "bc": "346",
+     "diff": "18"
     },
     {
      "rang": "4",
      "equipe": "CHATEAUNEUF HANDBALL",
-     "pts": "23",
-     "j": "10",
+     "pts": "24",
+     "j": "11",
      "g": "7",
      "n": "0",
-     "p": "3",
-     "bp": "293",
-     "bc": "277",
-     "diff": "16"
+     "p": "4",
+     "bp": "321",
+     "bc": "307",
+     "diff": "14"
     },
     {
      "rang": "5",
      "equipe": "HYERES OLYMPIQUE SPORT HANDBALL",
-     "pts": "22",
-     "j": "10",
+     "pts": "23",
+     "j": "11",
      "g": "6",
      "n": "2",
-     "p": "2",
-     "bp": "323",
-     "bc": "281",
-     "diff": "42"
+     "p": "3",
+     "bp": "352",
+     "bc": "311",
+     "diff": "41"
     },
     {
      "rang": "6",
-     "equipe": "NARBONNE HANDBALL",
-     "pts": "19",
-     "j": "10",
+     "equipe": "AVIGNON HANDBALL",
+     "pts": "20",
+     "j": "11",
      "g": "4",
      "n": "1",
-     "p": "5",
-     "bp": "304",
-     "bc": "295",
-     "diff": "9"
+     "p": "6",
+     "bp": "337",
+     "bc": "360",
+     "diff": "-23"
     },
     {
      "rang": "7",
+     "equipe": "NARBONNE HANDBALL",
+     "pts": "20",
+     "j": "11",
+     "g": "4",
+     "n": "1",
+     "p": "6",
+     "bp": "332",
+     "bc": "329",
+     "diff": "3"
+    },
+    {
+     "rang": "8",
+     "equipe": "SMUC HANDBALL",
+     "pts": "19",
+     "j": "11",
+     "g": "4",
+     "n": "0",
+     "p": "7",
+     "bp": "336",
+     "bc": "354",
+     "diff": "-18"
+    },
+    {
+     "rang": "9",
      "equipe": "DRAGUIGNAN VAR HANDBALL",
      "pts": "17",
      "j": "10",
@@ -6134,30 +7560,6 @@
      "bp": "266",
      "bc": "315",
      "diff": "-49"
-    },
-    {
-     "rang": "8",
-     "equipe": "AVIGNON HANDBALL",
-     "pts": "17",
-     "j": "10",
-     "g": "3",
-     "n": "1",
-     "p": "6",
-     "bp": "300",
-     "bc": "326",
-     "diff": "-26"
-    },
-    {
-     "rang": "9",
-     "equipe": "SMUC HANDBALL",
-     "pts": "16",
-     "j": "10",
-     "g": "3",
-     "n": "0",
-     "p": "7",
-     "bp": "302",
-     "bc": "326",
-     "diff": "-24"
     },
     {
      "rang": "10",
@@ -6174,26 +7576,26 @@
     {
      "rang": "11",
      "equipe": "SUD ACTION MARSEILLE",
-     "pts": "14",
-     "j": "10",
+     "pts": "15",
+     "j": "11",
      "g": "4",
      "n": "1",
-     "p": "5",
-     "bp": "304",
-     "bc": "280",
-     "diff": "24"
+     "p": "6",
+     "bp": "338",
+     "bc": "317",
+     "diff": "21"
     },
     {
      "rang": "12",
      "equipe": "MARTIGUES HANDBALL",
-     "pts": "14",
-     "j": "10",
+     "pts": "15",
+     "j": "11",
      "g": "2",
      "n": "0",
-     "p": "8",
-     "bp": "289",
-     "bc": "383",
-     "diff": "-94"
+     "p": "9",
+     "bp": "318",
+     "bc": "431",
+     "diff": "-113"
     }
    ],
    "matchs": [
@@ -6301,8 +7703,8 @@
      "journee": "11",
      "domicile": "SMUC HANDBALL",
      "exterieur": "NARBONNE HANDBALL",
-     "score_dom": null,
-     "score_ext": null,
+     "score_dom": "34",
+     "score_ext": "28",
      "salle": ""
     },
     {
