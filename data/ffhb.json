@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T05:48+00:00",
+ "maj": "2026-12-31T05:49+00:00",
  "competitions": [
   {
    "competition": "Coupe Departementale 13 Masculine Saison 2026-2027",
@@ -1294,15 +1294,6 @@
    "matchs": [
     {
      "date": null,
-     "journee": "13",
-     "domicile": "PAYS AUBAGNE HANDBALL AGGLOMERATION 1",
-     "exterieur": "SMUC HANDBALL",
-     "score_dom": null,
-     "score_ext": null,
-     "salle": ""
-    },
-    {
-     "date": null,
      "journee": "15",
      "domicile": "APHB EYGUIERES CLUB",
      "exterieur": "SMUC HANDBALL",
@@ -1441,6 +1432,15 @@
      "journee": "12",
      "domicile": "SMUC HANDBALL",
      "exterieur": "CHATEAUNEUF HANDBALL",
+     "score_dom": null,
+     "score_ext": null,
+     "salle": ""
+    },
+    {
+     "date": "2027-02-13T16:00:00+01:00",
+     "journee": "13",
+     "domicile": "PAYS AUBAGNE HANDBALL AGGLOMERATION 1",
+     "exterieur": "SMUC HANDBALL",
      "score_dom": null,
      "score_ext": null,
      "salle": ""
